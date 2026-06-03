@@ -20,6 +20,8 @@ View your app in AI Studio: https://ai.studio/apps/40a72a05-8838-4c9a-9bfb-0dbdd
    `npm run dev`
 ---
 
+---
+
 ## Contributors
 
 - navadeep-pixel
